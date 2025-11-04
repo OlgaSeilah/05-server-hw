@@ -1,0 +1,16 @@
+{
+  "name": "05-server-hw",
+  "version": "1.0.0",
+  "description": "simple server with text printing",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server-hw.js"
+  },
+  "keywords": [],
+  "author": "seilah",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
